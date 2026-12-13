@@ -1,0 +1,12 @@
+/* Apply the same font choices to every element on the page. */
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style the smaller heading, following the video's simple example. */
+h3 {
+  /* Draw a thin dashed border using the CSS color named tomato. */
+  border: 2px dashed tomato;
+  /* Leave space between the text and the border. */
+  padding: 20px;
+}
