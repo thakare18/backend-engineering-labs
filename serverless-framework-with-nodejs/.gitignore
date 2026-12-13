@@ -1,0 +1,7 @@
+# Generated deployment packages and installed dependencies.
+.serverless/
+node_modules/
+
+# Local credentials and environment files must stay off GitHub.
+.env
+.env.*
