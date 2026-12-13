@@ -1,0 +1,32 @@
+# Service name used in the video's example.
+service: youtube-api
+
+# The video uses Serverless Framework major version 3.
+frameworkVersion: '3'
+
+provider:
+  # Deploy the functions to AWS.
+  name: aws
+  # Historical runtime shown in the video; see the README version note.
+  runtime: nodejs18.x
+  # AWS Mumbai region.
+  region: ap-south-1
+
+functions:
+  youtubeHelloFn:
+    # Read hello.js and call its exported handler function.
+    handler: hello.handler
+    events:
+      # API Gateway starts this function for GET requests to /hello.
+      - httpApi:
+          path: /hello
+          method: GET
+
+  youtubeByeFn:
+    # Read bye.js and call its exported handler function.
+    handler: bye.handler
+    events:
+      # API Gateway starts this function for GET requests to /bye.
+      - httpApi:
+          path: /bye
+          method: GET
