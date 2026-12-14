@@ -192,12 +192,3 @@ Expiry does not erase a file already downloaded by the browser. A previously ope
 | Expired link | Run `npm start` and open the newly generated link immediately |
 | `Promise { ... }` instead of the URL | Wait for the async function with `await`, as `main()` does |
 
-## Upload to GitHub
-
-Upload this folder's source files, README, `.env.example`, `.gitignore`, `package.json` and `package-lock.json`. Leave out `.env` and `node_modules`. Do not publish a generated signed URL.
-
-You can place the folder inside your `backend-engineering-labs` repository beside the Kafka, Redis and CORS exercises.
-
-## Verification
-
-The example was checked locally for JavaScript syntax, missing-setting errors and GET URL signing using dummy credentials. The signed request includes the selected bucket/key and a 20-second expiry. No real AWS account was used for verification, so actual S3 access, IAM changes and browser expiry must be tried with your own learning account.
