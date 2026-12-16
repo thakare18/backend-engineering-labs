@@ -1,0 +1,18 @@
+{
+  "name": "aws-s3-direct-upload-with-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice S3 PUT and GET signed URLs, listing objects, and deleting one object",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "put": "node --env-file=.env index.js put",
+    "get": "node --env-file=.env index.js get",
+    "list": "node --env-file=.env index.js list",
+    "delete": "node --env-file=.env index.js delete"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1189.0",
+    "@aws-sdk/s3-request-presigner": "3.1189.0"
+  }
+}
