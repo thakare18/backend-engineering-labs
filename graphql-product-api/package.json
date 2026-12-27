@@ -1,0 +1,17 @@
+{
+  "name": "graphql-product-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small GraphQL API for reading and renaming marketplace products.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "graphql": "^16.15.0",
+    "graphql-yoga": "^5.24.6"
+  }
+}
